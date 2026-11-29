@@ -371,7 +371,7 @@ height: auto;
 
 .contact-image {
     display: block;
-    width: 300px;
+    width: 100%;
     height: auto;
     margin: 30px auto;
     border-radius: 12px;
