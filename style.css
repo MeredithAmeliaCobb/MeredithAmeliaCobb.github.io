@@ -368,3 +368,11 @@ height: auto;
     }
 
 }
+
+.contact-image {
+    display: block;
+    width: 300px;
+    height: auto;
+    margin: 30px auto;
+    border-radius: 12px;
+}
