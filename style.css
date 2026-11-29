@@ -369,10 +369,25 @@ height: auto;
 
 }
 
+.contact-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
 .contact-image {
-    display: block;
-    width: 100%;
+    width: 50%;
+    max-width: 500px;
     height: auto;
-    margin: 30px auto;
     border-radius: 12px;
+    object-fit: cover;
+}
+
+.contact-info {
+    flex: 1;
+    font-size: 18px;
+    text-align: left;
 }
